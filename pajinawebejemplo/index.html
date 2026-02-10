@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> UPBtec 2026 Conferencia </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="encabezado">
+    <img src="upbtitulo.png" alt="Logo UPBtec" class="logo">
+    <p> Bienvenidos a Upbtec 2026 La Conferencia definitiva de tecnología y programación</p>
+</header>
+
+<!-- NAV RESPONSIVE (hamburguesa en celular, normal en escritorio) -->
+<nav class="menu-nav">
+    <div class="menu-container">
+
+        <div class="menu-brand">
+            <span class="menu-title">Menú</span>
+        </div>
+
+        <!-- Checkbox (controla abrir/cerrar sin JS) -->
+        <input type="checkbox" id="menu-toggle" class="menu-toggle">
+
+        <!-- Botón hamburguesa (solo se ve en celular) -->
+        <label for="menu-toggle" class="menu-btn" aria-label="Abrir menú">☰</label>
+
+        <!-- Links -->
+        <div class="menu-links">
+            <a href="#about">Acerca del evento</a>
+            <a href="#schedule">Cronograma</a>
+            <a href="#speakers">Ponentes</a>
+            <a href="#contact">Contacto</a>
+        </div>
+    </div>
+</nav>
+
+<section id="about">
+    <h2>Acerca del evento</h2>
+    <p>
+        Upbtec 2026 reúne a las mentes líderes en programación,
+        tecnología e innovación en bucaramanga, Únete a un día de conferencias informativas,
+        talleres prácticos y una oportunidad para conectar con otros entusiastas
+        y profesionales de todo el mundo.
+    </p>
+</section>
+
+<section id="schedule">
+    <h2>Cronograma del evento</h2>
+
+    <div class="table-responsive">
+        <table>
+            <thead>
+                <tr>
+                    <th>Hora</th>
+                    <th>Sesión</th>
+                    <th>Conferencista</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>9:00 AM</td>
+                    <td>Conferencia de apertura</td>
+                    <td>Plataforma de programación</td>
+                </tr>
+                <tr>
+                    <td>10:30 AM</td>
+                    <td>Comprendiendo la IA y el aprendizaje automático</td>
+                    <td>Sr. Arvind Kumar</td>
+                </tr>
+                <tr>
+                    <td>1:00 PM</td>
+                    <td>Receso para almuerzo</td>
+                    <td>-----------------------------------</td>
+                </tr>
+                <tr>
+                    <td>2:00 PM</td>
+                    <td>Explorando el futuro de la computación en la nube</td>
+                    <td>Sra. Neha Gupta</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</section>
+
+<section id="speakers">
+    <h2>Conoce a los ponentes</h2>
+    <ul>
+        <li><strong>Esp. Carlos Andrés Mejía:</strong> Experta e investigadora en inteligencia artificial</li>
+        <li><strong>Ing. Laura Fernanda Ríos:</strong> Científico de datos senior en techWave</li>
+        <li><strong>Ing. Juan Sebastián Torres:</strong> Especialista en computación en la nube en cloudtech</li>
+        <li><strong>Esp. María Paula González:</strong> Desarrollador full stack y contribuidor open source</li>
+    </ul>
+</section>
+
+<section id="contact">
+    <h2>Contáctanos</h2>
+
+    <form>
+        <label for="name">Nombre:</label><br>
+        <input type="text" id="name" name="name"><br><br>
+
+        <label for="email">Correo Electrónico:</label><br>
+        <input type="email" id="email" name="email"><br><br>
+
+        <label for="message">Mensaje:</label><br>
+        <textarea id="message" name="message" rows="4"></textarea><br><br>
+
+        <button type="submit">Enviar</button>
+    </form>
+</section>
+
+</body>
+</html>
+
